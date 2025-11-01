@@ -1,0 +1,20 @@
+@use "variables" as v;
+
+/* Limitador de ancho y padding lateral */
+@mixin container() {
+  width: 100%;
+  max-width: v.$max-width-container;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: v.$spacing-s;
+  padding-right: v.$spacing-s;
+}
+
+/* Breakpoints mobile-first */
+@mixin respond($size) {
+  @if $size == "md" {
+    @media (min-width: 768px) { @content; }
+  } @else if $size == "lg" {
+    @media (min-width: 1024px) { @content; }
+  }
+}

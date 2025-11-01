@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<title>Albacete · Guía rápida para visitar la ciudad</title>
+    <meta
+      name="description"
+      content="Descubre Albacete: qué ver, qué comer y consejos prácticos para tu visita. Guía rápida en una sola página."
+    />
+
+    <!-- Dependencia externa: FontAwesome (se puede añadir también vía npm).
+         Si usas la versión npm, elimina este <link> y haz @use del CSS en tu SCSS. -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body class="site">
+    
+
+    <!-- HEADER / HERO -->
+    <header class="hero" id="hero">
+      <div class="hero__overlay">
+        <div class="hero__content container">
+          <!-- NAV PRINCIPAL -->
+          <nav class="hero__nav main-nav" aria-label="Navegación principal">
+            <a class="main-nav__logo" href="#hero" aria-label="Ir al inicio de la página Albacete">
+              <span class="main-nav__logo-text">Albacete</span>
+            </a>
+
+            <ul class="main-nav__list">
+              <li class="main-nav__item">
+                <a class="main-nav__link" href="#visitar">Qué ver</a>
+              </li>
+              <li class="main-nav__item">
+                <a class="main-nav__link" href="#gastronomia">Gastronomía</a>
+              </li>
+              <li class="main-nav__item">
+                <a class="main-nav__link" href="#info">Información práctica</a>
+              </li>
+            </ul>
+          </nav>
+
+          <!-- BLOQUE DE TEXTO DEL HERO -->
+          <div class="hero__textblock">
+            <h1 class="hero__title">Albacete</h1>
+            
+
+            <p class="hero__subtitle">
+              Ciudad cómoda, llana y directa. Cuchillería tradicional, tapeo sin prisas y la Feria
+              más famosa de Castilla-La Mancha.
+            </p>
+
+            <a class="hero__cta btn btn--primary" href="#visitar">Plan de visita en 1 día</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <!-- SECCIÓN QUÉ VISITAR -->
+      <section id="visitar" class="section places">
+        <div class="container">
+          <header class="section__header">
+            <h2 class="section__title">
+              <i class="fa-solid fa-map-location-dot section__icon" aria-hidden="true"></i>
+              Qué ver en Albacete
+            </h2>
+            <p class="section__intro">
+              Todo está cerca. Esto es lo bueno de Albacete: en una mañana puedes ver lo esencial a pie.
+            </p>
+          </header>
+
+          <div class="places__grid">
+            <!-- Lugar 1 -->
+            <article class="card-place">
+              <div class="card-place__img-wrapper">
+                <img
+                  class="card-place__img"
+                  src="./assets/images/pasaje-lodares.jpg"
+                  alt="Pasaje de Lodares, galería modernista en Albacete"
+                />
+              </div>
+              <div class="card-place__body">
+                <h3 class="card-place__title">Pasaje de Lodares</h3>
+                <p class="card-place__text">
+                  Galería modernista de 1925. Es uno de los símbolos de la ciudad: hierro, cristal,
+                  balcones, y luz natural entrando desde arriba. Foto obligatoria.
+                </p>
+              </div>
+            </article>
+
+            <!-- Lugar 2 -->
+            <article class="card-place">
+              <div class="card-place__img-wrapper">
+                <img
+                  class="card-place__img"
+                  src="./assets/images/catedral.jpg"
+                  alt="Catedral de San Juan Bautista en Albacete"
+                />
+              </div>
+              <div class="card-place__body">
+                <h3 class="card-place__title">Catedral de San Juan Bautista</h3>
+                <p class="card-place__text">
+                  Mezcla de estilos gótico, renacentista y neogótico. Interior muy cuidado y plaza
+                  tranquila alrededor.
+                </p>
+              </div>
+            </article>
+
+            <!-- Lugar 3 -->
+            <article class="card-place">
+              <div class="card-place__img-wrapper">
+                <img
+                  class="card-place__img"
+                  src="./assets/images/feria.jpg"
+                  alt="Recinto ferial de la Feria de Albacete"
+                />
+              </div>
+              <div class="card-place__body">
+                <h3 class="card-place__title">Recinto Ferial</h3>
+                <p class="card-place__text">
+                  Llamado “la Sartén”. Abierto todo el año, pero en septiembre (del 7 al 17) se
+                  convierte en una de las ferias más famosas de España.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN GASTRONOMÍA -->
+      <section id="gastronomia" class="section food">
+        <div class="container">
+          <header class="section__header">
+            <h2 class="section__title">
+              <i class="fa-solid fa-utensils section__icon" aria-hidden="true"></i>
+              Comer en Albacete
+            </h2>
+            <p class="section__intro">
+              Cocina manchega directa y sin postureo.
+            </p>
+          </header>
+
+          <ul class="food-list">
+            <li class="food-list__item">
+              <h3 class="food-list__name">Atascaburras</h3>
+              <p class="food-list__desc">
+                Patata, bacalao desalado, ajo, aceite de oliva. Plato de invierno,
+                contundente y tradicional.
+              </p>
+            </li>
+
+            <li class="food-list__item">
+              <h3 class="food-list__name">Miguelitos de La Roda</h3>
+              <p class="food-list__desc">
+                Hojaldre relleno de crema pastelera. Dulce típico para acompañar el café.
+              </p>
+            </li>
+
+            <li class="food-list__item">
+              <h3 class="food-list__name">Tapeo por el centro</h3>
+              <p class="food-list__desc">
+                Zona de la Calle Concepción y alrededores: bares juntos, buen ambiente y
+                raciones pequeñas para ir picando.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- SECCIÓN INFORMACIÓN PRÁCTICA -->
+      <section id="info" class="section info">
+        <div class="container">
+          <header class="section__header">
+            <h2 class="section__title">
+              <i class="fa-solid fa-circle-info section__icon" aria-hidden="true"></i>
+              Información práctica
+            </h2>
+          </header>
+
+          <div class="info__grid">
+            <!-- Bloque transporte -->
+            <div class="info__block info__block--transport">
+              <h3 class="info__subtitle">
+                <i class="fa-solid fa-train info__icon" aria-hidden="true"></i>
+                Cómo llegar
+              </h3>
+              <p class="info__text">
+                Albacete tiene estación de tren con conexión rápida a Madrid y Valencia.
+                También se llega bien por autovía (A-31).
+              </p>
+            </div>
+
+            <!-- Bloque consejo -->
+            <div class="info__block info__block--tips">
+              <h3 class="info__subtitle">
+                <i class="fa-solid fa-lightbulb info__icon" aria-hidden="true"></i>
+                Consejo rápido
+              </h3>
+              <p class="info__text">
+                Ciudad súper llana: se recorre andando sin problema. Lleva calzado cómodo
+                y pregunta por la feria si vas en septiembre.
+              </p>
+            </div>
+
+            <!-- Bloque souvenir -->
+            <div class="info__block info__block--souvenir">
+              <h3 class="info__subtitle">
+                <i class="fa-solid fa-scissors info__icon" aria-hidden="true"></i>
+                    Recuerdo típico
+              </h3>
+              <p class="info__text">
+                Cuchillería. Es artesanía local de toda la vida y es un regalo útil.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <p class="site-footer__text">
+          Guía rápida de Albacete · Proyecto académico ·
+          <span class="site-footer__small">UOC · Herramientas HTML y CSS II</span>
+        </p>
+      </div>
+    </footer>
+    <script type="module" src="./assets/scripts/main.js"></script>
+
+  </body>
+</html>

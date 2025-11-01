@@ -1,0 +1,328 @@
+@import "./_variables.scss";
+@import "./_mixins.scss";
+
+/* Estilos globales base */
+html {
+  font-size: $html-font-size;
+  font-family: $font-stack-base;
+  color: $color-text-main;
+  background-color: $color-bg-light;
+}
+
+body.site {
+  line-height: 1.5;
+  margin: 0;
+  background-color: $color-bg-light;
+  color: $color-text-main;
+}
+
+/* Contenedor reutilizable */
+.container {
+  @include container();
+}
+
+/* -------------------
+   HERO (cabecera)
+-------------------- */
+.hero {
+ background-image: url("../images/hero-albacete.png");
+  background-size: cover;
+  background-position: center;
+  color: $color-text-light;
+  position: relative;
+  min-height: 60vh;
+  display: flex;
+  align-items: stretch;
+
+  &__overlay {
+    background: rgba(0, 0, 0, 0.45);
+    flex: 1;
+    display: flex;
+  }
+
+  &__content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding-top: $spacing-m;
+    padding-bottom: $spacing-l;
+  }
+
+  &__textblock {
+    margin-top: auto;
+    max-width: 40ch;
+    padding-bottom: $spacing-l;
+  }
+
+  &__title {
+    font-size: rem(32px);
+    font-weight: 700;
+    margin: 0 0 $spacing-s 0;
+    color: $color-text-light;
+  }
+
+  &__subtitle {
+    font-size: rem(18px);
+    margin: 0 0 $spacing-m 0;
+    color: $color-text-light;
+  }
+
+  &__cta {
+    margin-top: $spacing-s;
+  }
+
+  @include respond("md") {
+    min-height: 70vh;
+
+    &__title {
+      font-size: rem(40px);
+    }
+  }
+}
+
+/* -------------------
+   NAV PRINCIPAL
+-------------------- */
+.main-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: $spacing-s;
+  margin-bottom: $spacing-l;
+
+  &__logo-text {
+    font-weight: 700;
+    font-size: rem(20px);
+    color: $color-text-light;
+    text-decoration: none;
+  }
+
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $spacing-s;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  &__link {
+    color: $color-text-light;
+    font-size: rem(16px);
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+/* -------------------
+   SECCIONES
+-------------------- */
+.section {
+  padding-top: $spacing-l;
+  padding-bottom: $spacing-l;
+
+  &__header {
+    margin-bottom: $spacing-m;
+  }
+
+  &__title {
+    font-size: rem(24px);
+    font-weight: 600;
+    margin: 0 0 $spacing-xs 0;
+    display: flex;
+    align-items: center;
+    gap: $spacing-xs;
+    color: $color-primary;
+  }
+
+  &__icon {
+    font-size: rem(20px);
+  }
+
+  &__intro {
+    margin: 0;
+    max-width: 60ch;
+    font-size: rem(16px);
+    line-height: 1.4;
+    color: $color-text-main;
+  }
+}
+
+/* Grids responsive */
+.places__grid,
+.info__grid {
+  display: grid;
+  gap: $spacing-m;
+}
+
+@include respond("md") {
+  .places__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .info__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* -------------------
+   TARJETAS DE LUGARES
+-------------------- */
+.card-place {
+  background-color: $color-bg-light;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+
+  &__img-wrapper {
+    aspect-ratio: 4 / 3;
+    background-color: #ddd;
+    overflow: hidden;
+  }
+
+  &__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  &__body {
+    padding: $spacing-s;
+  }
+
+  &__title {
+    margin: 0 0 $spacing-xs 0;
+    font-size: rem(18px);
+    font-weight: 600;
+    color: $color-text-main;
+  }
+
+  &__text {
+    margin: 0;
+    font-size: rem(15px);
+    line-height: 1.4;
+    color: $color-text-main;
+  }
+}
+
+/* -------------------
+   LISTA GASTRONOMÍA
+-------------------- */
+.food-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  &__item {
+    border-left: 4px solid $color-primary;
+    padding-left: $spacing-s;
+    margin-bottom: $spacing-m;
+  }
+
+  &__name {
+    margin: 0 0 $spacing-xs 0;
+    font-size: rem(18px);
+    font-weight: 600;
+    color: $color-text-main;
+  }
+
+  &__desc {
+    margin: 0;
+    font-size: rem(15px);
+    line-height: 1.4;
+    color: $color-text-main;
+  }
+}
+
+/* -------------------
+   INFO PRÁCTICA
+-------------------- */
+.info {
+  &__block {
+    background-color: #fafafa;
+    border: 1px solid #e5e5e5;
+    border-radius: 6px;
+    padding: $spacing-s;
+
+    &--transport { border-left: 4px solid $color-accent; }
+    &--tips { border-left: 4px solid $color-primary; }
+    &--souvenir { border-left: 4px solid $color-accent; }
+  }
+
+  &__subtitle {
+    margin: 0 0 $spacing-xs 0;
+    font-size: rem(16px);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: $spacing-xs;
+    color: $color-text-main;
+  }
+
+  &__icon {
+    font-size: rem(16px);
+    color: $color-primary;
+  }
+
+  &__text {
+    margin: 0;
+    font-size: rem(15px);
+    line-height: 1.4;
+    color: $color-text-main;
+  }
+}
+
+/* -------------------
+   BOTONES
+-------------------- */
+.btn {
+  display: inline-block;
+  border: 0;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+  padding: $spacing-xs $spacing-m;
+  border-radius: 4px;
+  font-size: rem(16px);
+  line-height: 1.2;
+
+  &--primary {
+    background-color: $color-primary;
+    color: $color-text-light;
+
+    &:hover {
+      filter: brightness(1.1);
+    }
+  }
+}
+
+/* -------------------
+   FOOTER
+-------------------- */
+.site-footer {
+  background-color: $color-bg-dark;
+  color: $color-text-light;
+  font-size: rem(14px);
+
+  &__inner {
+    @include container();
+    padding-top: $spacing-m;
+    padding-bottom: $spacing-m;
+    text-align: center;
+  }
+
+  &__text {
+    margin: 0;
+  }
+
+  &__small {
+    opacity: 0.8;
+  }
+}
